@@ -2,9 +2,9 @@
 Desenvolvedor em formação (Análise e Desenvolvimento de Sistemas), com foco em desenvolvimento de software, estrutura de dados e análise de dados. Tenho um interesse particular pela interseção entre Tecnologia e Ciências Biológicas / Bioinformática, unindo lógica de programação com pesquisas e análises complexas.
 
 - 🌐 Atualmente trabalho como operador de loja no atacarejo Tenda Atacado .
-- 🌱 Atualmente estou aprendendo projetos de desenvolvimento de software e manipulação de dados em Python, Java e SQL.
+- 🌱 Atualmente estou desenvolvendo projetos de desenvolvimento de software e manipulação de dados em Python, Java e SQL.
 - ​🎯 Meus planos e objetivos futuros são o aprofundamento contínuo em estudos de Bioinformática e Engenharia de Software.
-- 😄 Pronouns:Ele/Dele
+- 😄 Pronomes:Ele/Dele
 
    
 
