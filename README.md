@@ -1,7 +1,7 @@
 ## Olá, meu nome é Leonardo David, tenho 28 anos e atualmente morador de Nova Odessa (SP). 
 Desenvolvedor em formação (Análise e Desenvolvimento de Sistemas), com foco em desenvolvimento de software, estrutura de dados e análise de dados. Tenho um interesse particular pela interseção entre Tecnologia e Ciências Biológicas / Bioinformática, unindo lógica de programação com pesquisas e análises complexas.
 
-- 🌐 Atualmente trabalho como operador de loja no atacarejo Tenda Atacado .
+- 🌐 Em busca de um estágio na área de TI.
 - 🌱 Atualmente estou desenvolvendo projetos de desenvolvimento de software e manipulação de dados em Python, Java e SQL.
 - ​🎯 Meus planos e objetivos futuros são o aprofundamento contínuo em estudos de Bioinformática e Engenharia de Software.
 - 😄 Pronomes:Ele/Dele
